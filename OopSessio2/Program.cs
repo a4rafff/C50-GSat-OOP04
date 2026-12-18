@@ -209,140 +209,174 @@
             //    #endregion
 
 
-            #region Q1
+            //#region Q1
 
 
+
+            ///*
+            //a) What is the difference between Method Overloading and Method Overriding?
+
+            //method Overloading static polymorphism and method Overriding dynmaic polymorphism
+            //and method Overloading same name of function but different parameter but method overridding function have same name but diffrent behiavor 
+
+
+
+            //b) What is the difference between Static Binding and Dynamic Binding?
+
+            // Static Binding do in comileTime and use with overloading and depended on ref of parent not object from child 
+            // Dynamic Binding do in runTime and use with overriding (virtual) and depended on object from child not ref of parent 
+
+            // */
+
+
+            //#region Q2
+            ///*
+            // * 
+
+            //a) What is the purpose of the sealed keyword when applied to a class?
+
+            //When we use this keyword, the class cannot be inherited.    
+
+
+            //b) What is the difference between a sealed class and a sealed method?
+
+            //in class cant be inherited but in method cant be override method
+
+
+            //c) Can a sealed method be overridden? Why?
+
+            //No, a sealed method cannot be overridden again because the sealed keyword prevents derived classes from overriding that method.
+
+
+            // */
+
+
+
+
+            //#endregion full example 
+
+            //// a. Create a Driver.
+
+            //Driver driver = new Driver(77, "Mohamed ashraf", "123");
+
+            //Console.WriteLine(driver.ToString());
+
+            //Console.WriteLine("-------------------------------------------");
+
+            ////b. Create a DeliveryCenter.
+
+            //DeliveryCenter deliveryCenter = new DeliveryCenter("Store");
+
+            ////c. Assign the Driver to the DeliveryCenter.
+
+            //deliveryCenter.Driver = driver;
+
+            ////d. Create one StandardShipment.
+
+            //StandardShipment standard = new StandardShipment("Abc", "laptob", 3, 40, new DeliveryAddress(1, "elhlaly", "assuit"));
+
+            ////e. Create one ExpressShipment.
+
+            //ExpressShipment express = new ExpressShipment("bcd", "iphone", 4, 50, new DeliveryAddress(2, "nasrcity", "cairo"),10);
+
+            ////f.Create one InternationalShipment.
+
+            //InternationalShipment International = new InternationalShipment("efg", "wallet", 5, 60, new DeliveryAddress(3, "gdfgdg", "gana"), 5, "africa");
+
+
+            ////g.Add all shipments to the DeliveryCenter.
+
+            //deliveryCenter.AddShipment(standard);
+            //deliveryCenter.AddShipment(express);
+            //deliveryCenter.AddShipment(International);
+
+            //// h. Print all shipments using PrintAllShipments().
+
+            //deliveryCenter.PrintAllShipments();
+
+            ////i. Call DeliveryHelper.PrintShipmentDetails() for each shipment.
+
+
+
+            //DeliveryHelper deliveryHelper = new DeliveryHelper();
+
+            //deliveryHelper.PrintShipmentDetails(standard);
+            //deliveryHelper.PrintShipmentDetails(express);
+            //deliveryHelper.PrintShipmentDetails(International);
+
+
+            ////j. Demonstrate both versions of UpdateWeight().
+
+            //Console.WriteLine("-------------------------------------------");
+
+
+            //Console.WriteLine($"Original Weight : {standard.Weight} KG");
+
+            //standard.UpdateWeight(5);
+
+            //Console.WriteLine($"Updated Weight : {standard.Weight} KG");
+
+            //standard.UpdateWeight(5, 0.5m);
+
+            //Console.WriteLine($"Updated Weight After Packing : {standard.Weight} KG");
+
+
+
+            ////k. Build a Shipment[] holding mixed types and print all of them in a loop.
+            //Console.WriteLine("-------------------------------------------");
+
+            //Shipment[] shipment = new Shipment[3] {
+            //standard,
+            //express,
+            //International
+            //};
+
+            //for (int i = 0; i < shipment.Length; i++)
+            //{
+            //    shipment[i].PrintShipment();
+
+            //}
+
+
+
+            ///* 
+            //   b) Demonstrate the sealed class and sealed method (comments or code).
+            //   in class cant be inherited but in method cant be override method
+            //*/
+
+
+            //#endregion
+
+
+
+
+            #region Q1,Q2
 
             /*
-            a) What is the difference between Method Overloading and Method Overriding?
+            Q1 Abstraction
 
-            method Overloading static polymorphism and method Overriding dynmaic polymorphism
-            and method Overloading same name of function but different parameter but method overridding function have same name but diffrent behiavor 
+            a) What is Abstraction in Object-Oriented Programming?
+            Abstraction is hiding complex implementation details and showing only the essential features to the user.
+            
+            b) Why is abstraction considered one of the four pillars of OOP?
+            Because it reduces complexity, hides unnecessary details, and makes code easier to understand, maintain, and reuse.
 
-              
 
-            b) What is the difference between Static Binding and Dynamic Binding?
-               
-             Static Binding do in comileTime and use with overloading and depended on ref of parent not object from child 
-             Dynamic Binding do in runTime and use with overriding (virtual) and depended on object from child not ref of parent 
+            Q2 Abstract Classes vs. Interfaces
+
+            a) What is the difference between an Abstract Class and an Interface?
+            interface class fully abstraction but abstract class contain some method dont implemented and method implemented  
+
+
+            b) When would you choose an Interface instead of an Abstract Class?
+            because interface class fully abstraction and can implement multiple interfaces in calss.
+            
+            c) Can a class inherit from multiple abstract classes? Can it implement multiple interfaces?
+            No , yes
+             
              
              */
 
-
-            #region Q2
-            /*
-             * 
-             
-            a) What is the purpose of the sealed keyword when applied to a class?
-             
-            When we use this keyword, the class cannot be inherited.    
-            
-
-            b) What is the difference between a sealed class and a sealed method?
-              
-            in class cant be inherited but in method cant be override method
-
-
-            c) Can a sealed method be overridden? Why?
-
-            No, a sealed method cannot be overridden again because the sealed keyword prevents derived classes from overriding that method.
-
-
-             */
-
-
-
-
-            #endregion full example 
-
-            // a. Create a Driver.
-
-            Driver driver = new Driver(77, "Mohamed ashraf", "123");
-
-            Console.WriteLine(driver.ToString());
-
-            Console.WriteLine("-------------------------------------------");
-
-            //b. Create a DeliveryCenter.
-
-            DeliveryCenter deliveryCenter = new DeliveryCenter("Store");
-
-            //c. Assign the Driver to the DeliveryCenter.
-
-            deliveryCenter.Driver = driver;
-
-            //d. Create one StandardShipment.
-
-            StandardShipment standard = new StandardShipment("Abc", "laptob", 3, 40, new DeliveryAddress(1, "elhlaly", "assuit"));
-
-            //e. Create one ExpressShipment.
-
-            ExpressShipment express = new ExpressShipment("bcd", "iphone", 4, 50, new DeliveryAddress(2, "nasrcity", "cairo"),10);
-
-            //f.Create one InternationalShipment.
-
-            InternationalShipment International = new InternationalShipment("efg", "wallet", 5, 60, new DeliveryAddress(3, "gdfgdg", "gana"), 5, "africa");
-
-
-            //g.Add all shipments to the DeliveryCenter.
-
-            deliveryCenter.AddShipment(standard);
-            deliveryCenter.AddShipment(express);
-            deliveryCenter.AddShipment(International);
-
-            // h. Print all shipments using PrintAllShipments().
-
-            deliveryCenter.PrintAllShipments();
-
-            //i. Call DeliveryHelper.PrintShipmentDetails() for each shipment.
-
-            
-
-            DeliveryHelper deliveryHelper = new DeliveryHelper();
-
-            deliveryHelper.PrintShipmentDetails(standard);
-            deliveryHelper.PrintShipmentDetails(express);
-            deliveryHelper.PrintShipmentDetails(International);
-
-           
-            //j. Demonstrate both versions of UpdateWeight().
-
-            Console.WriteLine("-------------------------------------------");
-
-
-            Console.WriteLine($"Original Weight : {standard.Weight} KG");
-
-            standard.UpdateWeight(5);
-
-            Console.WriteLine($"Updated Weight : {standard.Weight} KG");
-
-            standard.UpdateWeight(5, 0.5m);
-
-            Console.WriteLine($"Updated Weight After Packing : {standard.Weight} KG");
-
-
-
-            //k. Build a Shipment[] holding mixed types and print all of them in a loop.
-            Console.WriteLine("-------------------------------------------");
-
-            Shipment[] shipment = new Shipment[3] {
-            standard,
-            express,
-            International
-            };
-
-            for (int i = 0; i < shipment.Length; i++)
-            {
-                shipment[i].PrintShipment();
-
-            }
-
-
-
-            /* 
-               b) Demonstrate the sealed class and sealed method (comments or code).
-               in class cant be inherited but in method cant be override method
-            */
 
 
             #endregion
