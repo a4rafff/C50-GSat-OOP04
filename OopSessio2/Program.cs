@@ -1,4 +1,6 @@
-﻿namespace OopSessio2
+﻿using System.Drawing;
+
+namespace OopSessio2
 {
     class Program
     {
@@ -379,7 +381,73 @@
 
 
 
-            #endregion
+            //a. Create one StandardShipment.
+
+            StandardShipment standard = new StandardShipment("Abc", "laptob", 3, 40, new DeliveryAddress(1, "elhlaly", "assuit"));
+
+            //b. Create one ExpressShipment.
+
+            ExpressShipment express = new ExpressShipment("bcd", "iphone", 4, 50, new DeliveryAddress(2, "nasrcity", "cairo"), 10);
+
+            //c.Create one InternationalShipment.
+
+            InternationalShipment International = new InternationalShipment("efg", "wallet", 5, 60, new DeliveryAddress(3, "gdfgdg", "gana"), 5, "africa");
+
+            //d. Add all shipments to the DeliveryCenter
+
+            DeliveryCenter deliveryCenter = new DeliveryCenter("Store");
+            deliveryCenter.AddShipment(standard);
+            deliveryCenter.AddShipment(express);
+            deliveryCenter.AddShipment(International);
+
+            //e.Print all shipment details.
+
+            Shipment[] shipment = new Shipment[] {
+            standard,
+            express,
+            International
+            };
+
+
+            deliveryCenter.PrintAllShipments();
+
+            //f. Print the tracking status of every shipment.
+
+
+            deliveryCenter.PrintTrackingStatuses();
+
+
+            // Print the insurance cost of every shipment.
+
+            deliveryCenter.PrintTrackingcost();
+
+
+            //h. Store the shipment objects in an ITrackable[] array and print their tracking statuses.
+
+
+            ITrackable[] trackables = new ITrackable[]
+                 {
+                   standard,
+                   express,
+                   International
+                 };
+
+
+            deliveryCenter.PrintTrackingStatuses();
+
+            //Store the shipment objects in an IInsurable[] array and print their insurance values.
+
+
+            IInsurable[] insurables = new IInsurable[]
+                  {
+                    standard,
+                    express,
+                    International
+                  };
+
+
+            deliveryCenter.PrintTrackingcost();
+            #endregion 
 
         }
     }

@@ -1,6 +1,6 @@
 ﻿namespace OopSessio2;
 
-internal class Shipment
+internal abstract class Shipment
 {
 
     private string trackingCode;
@@ -92,22 +92,25 @@ internal class Shipment
         }
     }
 
-    public virtual void PrintShipment()
-    {
-        Console.WriteLine($"Tracking Code: {TrackingCode}");
-        Console.WriteLine($"Description: {Description}");
-        Console.WriteLine($"Weight: {Weight}");
-        Console.WriteLine($"Delivery Fee: {DeliveryFee}");
-        DeliveryAddress.GetFullAddress(Destination);
-        Console.WriteLine($"Estimated Cost: {EstimatedCost}");
-    }
+    //public virtual void PrintShipment()
+    //{
+    //    Console.WriteLine($"Tracking Code: {TrackingCode}");
+    //    Console.WriteLine($"Description: {Description}");
+    //    Console.WriteLine($"Weight: {Weight}");
+    //    Console.WriteLine($"Delivery Fee: {DeliveryFee}");
+    //    DeliveryAddress.GetFullAddress(Destination);
+    //    Console.WriteLine($"Estimated Cost: {EstimatedCost}");
+    //}
 
     public virtual void PrintShipmentName()
     {
     }
 
 
-    public virtual decimal EstimatedCost => deliveryFee + ((decimal)weight * 5);
+    //public virtual decimal EstimatedCost => deliveryFee + ((decimal)weight * 5);
+
+    public abstract decimal EstimatedCost { get; }
+    public abstract void PrintShipment();
 
     public void UpdateWeight(decimal newWeight)
     {

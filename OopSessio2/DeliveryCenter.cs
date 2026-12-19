@@ -113,4 +113,26 @@ internal class DeliveryCenter
         }
     }
 
+
+    public void PrintTrackingStatuses()
+    {
+        foreach (Shipment shipment in shipments)
+        {
+            if (shipment != null && shipment is ITrackable trackable)
+            {
+                Console.WriteLine(trackable.GetTrackingStatus());
+            }
+        }
+    }
+
+    public void PrintTrackingcost()
+    {
+        foreach (Shipment shipment in shipments)
+        {
+            if (shipment != null && shipment is IInsurable insurable)
+            {
+                Console.WriteLine(insurable.CalculateInsurance());
+            }
+        }
+    }
 }

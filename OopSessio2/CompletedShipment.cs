@@ -2,9 +2,7 @@
 
 namespace OopSessio2;
 
-internal sealed class CompletedShipment : Shipment
+internal sealed class CompletedShipment
 {
-    public CompletedShipment(string trackingCode, string description, decimal weight, decimal deliveryFee, DeliveryAddress destination) : base(trackingCode, description, weight, deliveryFee, destination)
-    {
-    }
+   
 }
